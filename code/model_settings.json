@@ -1,0 +1,22 @@
+{
+  "python_target": "3.12.13",
+  "encoder": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "encoder_model_safetensors_sha256": "b5722100700c48b74c9c199c5f39ff9493c94d1497f719e791d4bc3861d7714a",
+  "translation_before_encoding": false,
+  "embedding_dimensions": 768,
+  "device": "cpu",
+  "umap": {"n_neighbors": 12, "n_components": 16, "min_dist": 0.0, "metric": "cosine"},
+  "hdbscan": {"min_cluster_size": 10, "min_samples": 7, "metric": "euclidean", "cluster_selection_method": "leaf", "prediction_data": true},
+  "reduce_frequent_words": true,
+  "representation": "KeyBERTInspired",
+  "coarse_targets": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+  "fine_targets": [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
+  "scan_seed": 42,
+  "selected_target": 52,
+  "selected_umap_random_state": null,
+  "outlier_topic": -1,
+  "reassignment_threshold": 0.40,
+  "supplementary_thresholds": [0.35, 0.40, 0.45],
+  "expert_draw_seed": 20261128,
+  "expert_order_seed": 20261129
+}
